@@ -1,0 +1,5 @@
+20251226	17:25:03	94fd8f72-f5cc-4b0d-a969-119d78031684	ValidationError: Todo validation failed: name: Path `name` is required.
+20260101	18:58:37	62a76dd3-4cbe-4d40-b5a4-d53384ee4b94	Error: Not allowed by CORS
+20260102	18:40:52	4e74c4b0-fed3-4c8d-a29d-b2ff6b3e4f53	SyntaxError: Unexpected token '"', ""nwe todo"" is not valid JSON
+20260102	18:42:45	3677ea2a-e970-46dc-9ed6-01530d73baa0	CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Todo"
+20260102	18:46:34	46f654f4-6c09-4036-92a7-9c77beb89df7	CastError: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Todo"
